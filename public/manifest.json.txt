@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "description": "Lumba AI Tech — software development, web applications, AI chatbots, website maintenance, freelancing and AI video visualization.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "luuh.pxxl",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "luuh.pxxl",
+  "start_url": "/",
+  "theme_color": "#ffffff"
+}
