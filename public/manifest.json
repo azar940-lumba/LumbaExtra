@@ -1,12 +1,27 @@
 {
   "background_color": "#ffffff",
-  "description": "Lumba AI Tech — software development, web applications, AI chatbots, website maintenance, freelancing and AI video visualization.",
+  "description": "Lumba AI Tech - software development, web applications, AI chat",
   "dir": "ltr",
   "display": "standalone",
-  "name": "luuh.pxxl",
+  "name": "Lumba AI Tech",
   "orientation": "any",
   "scope": "/",
-  "short_name": "luuh.pxxl",
+  "short_name": "Lumba AI",
   "start_url": "/",
-  "theme_color": "#ffffff"
+  "theme_color": "#ffffff",
+  "id": "/",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
